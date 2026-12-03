@@ -51,3 +51,5 @@ TVP World
 Mango.pl@SD
 Royalworld
 tvregionalna.pl
+Lone Star
+TBN Polska
