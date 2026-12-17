@@ -93,6 +93,8 @@ http://57.128.231.171:8080/281/index.m3u8
 http://57.128.231.171:8080/280/index.m3u8
 #EXTINF:-1 gracy-martwy-od="2026-10-30" tvg-id="DiscoveryScienceEurope.uk@Poland" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Discovery_Science_2017_Logo.svg/960px-Discovery_Science_2017_Logo.svg.png" group-title="Science",Discovery Science Europe Poland (1080p)
 http://57.128.231.171:8080/279/index.m3u8
+#EXTINF:-1 gracy-martwy-od="2026-12-17" tvg-id="Disney Junior" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Kids",Disney Junior (Poland) (576p)
+http://111.88.7.92:8000/play/a00o/index.m3u8
 #EXTINF:-1 gracy-martwy-od="2026-10-30" tvg-id="Disney Junior" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Kids",Disney Junior (Poland) (576p)
 http://57.128.231.171:8080/277/index.m3u8
 #EXTINF:-1 gracy-odstawiony="1" tvg-id="DrGMedicalExaminer.pl@HD" tvg-logo="" group-title="General",Dr G Medical Examiner
@@ -137,7 +139,7 @@ http://92.114.85.87:8008/play/a009/index.m3u8
 http://92.114.85.87:8008/play/a008/index.m3u8
 #EXTINF:-1 gracy-martwy-od="2026-12-15" tvg-id="FILMBOX+ Festival" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" group-title="Movies",FILMBOX+ Festival Poland
 http://92.114.85.87:8018/play/a009/index.m3u8
-#EXTINF:-1 gracy-martwy-od="2026-12-09" tvg-id="FILMBOX+ Hits" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" group-title="Movies",FILMBOX+ Hits (720p)
+#EXTINF:-1 gracy-ok-z-rzedu="1" gracy-martwy-od="2026-12-09" tvg-id="FILMBOX+ Hits" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" group-title="Movies",FILMBOX+ Hits (720p)
 https://cdn.bulgariatv.workers.dev/filmboxplus.m3u8
 #EXTINF:-1 gracy-martwy-od="2026-10-30" tvg-id="FILMBOX+ One" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png" group-title="Movies",FILMBOX+ One (1080p)
 http://57.128.231.171:8080/236/index.m3u8
