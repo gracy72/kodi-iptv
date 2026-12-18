@@ -23,7 +23,7 @@ http://57.128.231.171:8080/317/index.m3u8
 http://92.114.85.87:8010/play/a00g/index.m3u8
 #EXTINF:-1 gracy-martwy-od="2026-10-30" tvg-id="AXN" tvg-logo="https://i.imgur.com/i5wOhkf.png" group-title="Movies",AXN Poland (1080p)
 http://92.114.85.87:8015/play/a00f/index.m3u8
-#EXTINF:-1 gracy-martwy-od="2026-12-11" tvg-id="AXN Spin" tvg-logo="https://i.imgur.com/uVFenKm.png" group-title="Entertainment",AXN Spin (576i)
+#EXTINF:-1 gracy-ok-z-rzedu="1" gracy-martwy-od="2026-12-11" tvg-id="AXN Spin" tvg-logo="https://i.imgur.com/uVFenKm.png" group-title="Entertainment",AXN Spin (576i)
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
 #EXTINF:-1 gracy-martwy-od="2026-10-29" tvg-id="AXN Spin" tvg-logo="https://i.imgur.com/LGEbwnT.png" group-title="Series",AXN Spin (Poland)
 http://92.114.85.87:8010/play/a00b/index.m3u8
@@ -139,8 +139,6 @@ http://92.114.85.87:8008/play/a009/index.m3u8
 http://92.114.85.87:8008/play/a008/index.m3u8
 #EXTINF:-1 gracy-martwy-od="2026-12-15" tvg-id="FILMBOX+ Festival" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" group-title="Movies",FILMBOX+ Festival Poland
 http://92.114.85.87:8018/play/a009/index.m3u8
-#EXTINF:-1 gracy-ok-z-rzedu="1" gracy-martwy-od="2026-12-09" tvg-id="FILMBOX+ Hits" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" group-title="Movies",FILMBOX+ Hits (720p)
-https://cdn.bulgariatv.workers.dev/filmboxplus.m3u8
 #EXTINF:-1 gracy-martwy-od="2026-10-30" tvg-id="FILMBOX+ One" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png" group-title="Movies",FILMBOX+ One (1080p)
 http://57.128.231.171:8080/236/index.m3u8
 #EXTINF:-1 gracy-martwy-od="2026-12-13" tvg-id="Film Mania" tvg-logo="https://i.imgur.com/crhsomk.png" group-title="Movies",Film Mania Poland
