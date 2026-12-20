@@ -23,6 +23,8 @@ http://57.128.231.171:8080/317/index.m3u8
 http://92.114.85.87:8010/play/a00g/index.m3u8
 #EXTINF:-1 gracy-martwy-od="2026-10-30" tvg-id="AXN" tvg-logo="https://i.imgur.com/i5wOhkf.png" group-title="Movies",AXN Poland (1080p)
 http://92.114.85.87:8015/play/a00f/index.m3u8
+#EXTINF:-1 gracy-martwy-od="2026-12-20" tvg-id="AXN Spin" tvg-logo="https://i.imgur.com/uVFenKm.png" group-title="Entertainment",AXN Spin (576i)
+https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
 #EXTINF:-1 gracy-martwy-od="2026-10-29" tvg-id="AXN Spin" tvg-logo="https://i.imgur.com/LGEbwnT.png" group-title="Series",AXN Spin (Poland)
 http://92.114.85.87:8010/play/a00b/index.m3u8
 #EXTINF:-1 gracy-martwy-od="2026-10-30" tvg-id="BBC Brit" tvg-logo="https://i.imgur.com/i4remZo.png" group-title="Entertainment",BBC Brit (1080p)
@@ -91,8 +93,6 @@ http://57.128.231.171:8080/281/index.m3u8
 http://57.128.231.171:8080/280/index.m3u8
 #EXTINF:-1 gracy-martwy-od="2026-10-30" tvg-id="DiscoveryScienceEurope.uk@Poland" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Discovery_Science_2017_Logo.svg/960px-Discovery_Science_2017_Logo.svg.png" group-title="Science",Discovery Science Europe Poland (1080p)
 http://57.128.231.171:8080/279/index.m3u8
-#EXTINF:-1 gracy-ok-z-rzedu="1" gracy-martwy-od="2026-12-17" tvg-id="Disney Junior" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Kids",Disney Junior (Poland) (576p)
-http://111.88.7.92:8000/play/a00o/index.m3u8
 #EXTINF:-1 gracy-martwy-od="2026-10-30" tvg-id="Disney Junior" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Kids",Disney Junior (Poland) (576p)
 http://57.128.231.171:8080/277/index.m3u8
 #EXTINF:-1 gracy-odstawiony="1" tvg-id="DrGMedicalExaminer.pl@HD" tvg-logo="" group-title="General",Dr G Medical Examiner
